@@ -1,0 +1,6 @@
+{
+  "name": "Instant Download",
+  "description": "The ultimate premium multi-platform media downloader. Paste your link and instantly extract high-quality video or audio formats safely, securely, and with zero ads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
